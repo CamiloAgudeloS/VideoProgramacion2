@@ -13,6 +13,7 @@ public class HelloController {
     protected void onHelloButtonClick() {
         JOptionPane.showMessageDialog(null,"Hola gente de Youtube");
         JOptionPane.showMessageDialog(null,"Hola mundo");
+        JOptionPane.showMessageDialog(null,"bienvenido profesor");
 
     }
 }
