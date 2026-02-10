@@ -12,5 +12,6 @@ public class HelloController {
     @FXML
     protected void onHelloButtonClick() {
         JOptionPane.showMessageDialog(null,"Hola gente de Youtube");
+        JOptionPane.showMessageDialog(null,"Hello youtube people");
     }
 }
