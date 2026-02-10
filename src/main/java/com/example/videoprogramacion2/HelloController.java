@@ -14,6 +14,8 @@ public class HelloController {
         JOptionPane.showMessageDialog(null,"Hola gente de Youtube");
         JOptionPane.showMessageDialog(null,"Hola mundo");
         JOptionPane.showMessageDialog(null,"bienvenido profesor");
+        JOptionPane.showMessageDialog(null,"bienvenido Pepe");
+
 
     }
 }
